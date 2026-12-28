@@ -2524,11 +2524,11 @@
     }
   ],
   "runs": {
-    "last_finished": "2026-12-28 01:20:17Z",
-    "last_started": "2026-12-28 01:18:21Z",
-    "new": 58,
-    "note": "",
-    "ok": true
+    "last_finished": "2026-12-28 08:22:07Z",
+    "last_started": "2026-12-28 08:21:12Z",
+    "new": 0,
+    "note": "kufar:iph11: HTTPError: 403 Client Error: Forbidden for url: https://api.kufar.by/search-api/v2/search/rendered-paginated?size=200&sort=lst.d&query=iphone+11&cat=17010&rgn=7; kufar:iph12: HTTPError: 403 Client Error: Forbidden for url: https://api.kufar.by/search-api/v2/search/rendered-paginated?size=200&sort=lst.d&query=iphone+12&cat=17010&rgn=7; kufar:iph13: HTTPError: 403 Client Error: Forbidden for url: https://api.kufar.by/search-api/v2/search/rendered-paginated?size=200&sort=lst.d&query=ip",
+    "ok": false
   },
   "seen": {
     "kufar:adidas46": [
